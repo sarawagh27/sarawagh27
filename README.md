@@ -1,8 +1,8 @@
 <picture>
-  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/banner-day-still.webp" />
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/banner-night-still.webp" />
-  <source media="(prefers-color-scheme: light)" srcset="assets/banner-day.webp" />
-  <img src="assets/banner-night.webp" alt="Hi, I'm Sara" width="100%" />
+  <source media="(prefers-reduced-motion: reduce) and (prefers-color-scheme: light)" srcset="assets/hi-day-still.webp" />
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/hi-night-still.webp" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hi-day.webp" />
+  <img src="assets/hi-night.webp" alt="Hi, I'm Sara" width="100%" />
 </picture>
 
 ### About me
