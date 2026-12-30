@@ -8,9 +8,9 @@
 </a>
 
 <p align="center">
-  <a href="https://sarawagh-portfolio.vercel.app"><img src="assets/link-portfolio.webp" alt="Portfolio" width="32.5%" /></a>
-  <a href="https://clario-blond.vercel.app/"><img src="assets/link-clario.webp" alt="Clario" width="32.5%" /></a>
-  <a href="https://www.linkedin.com/in/sarawagh/"><img src="assets/link-linkedin.webp" alt="LinkedIn" width="32.5%" /></a>
+  <a href="https://sarawagh-portfolio.vercel.app"><img src="assets/link-portfolio.webp" alt="Portfolio" width="32%" /></a>
+  <a href="https://clario-blond.vercel.app/"><img src="assets/link-clario.webp" alt="Clario" width="32%" /></a>
+  <a href="https://www.linkedin.com/in/sarawagh/"><img src="assets/link-linkedin.webp" alt="LinkedIn" width="32%" /></a>
 </p>
 
 <h3 align="center">I take things apart to see how they work, then build something people can use.</h3>
